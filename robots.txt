@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibitoyebunmi72-source.github.io/my-shop-app/sitemap.xml
